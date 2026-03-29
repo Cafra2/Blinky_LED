@@ -1,0 +1,56 @@
+# Build de CubeIDE
+Debug/
+Release/
+bin/
+obj/
+
+# Archivos locales de configuración del IDE
+.settings/
+.location
+
+# Archivos temporales de CubeMX
+.mxproject
+
+# Otros
+*.bak
+*.log
+
+# --- Proyectos de STM32CubeIDE / Eclipse ---
+bin/
+obj/
+Debug/
+Release/
+*.list
+*.map
+*.elf
+*.hex
+*.bin
+*.exe
+
+# Archivos de configuración local del usuario (NO SUBIR)
+# Estos archivos contienen rutas absolutas de tu PC que romperían el proyecto en Linux
+.settings/
+.launches/
+.location
+*.bak
+
+# --- Archivos de STM32CubeMX ---
+# Este archivo es un log temporal que genera MX al trabajar
+.mxproject
+
+# --- Archivos de Sistema y Editores ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# --- Opcional: Librerías de Drivers ---
+# Si quieres que tu repo sea muy liviano, puedes ignorar los Drivers 
+# y que cada uno los descargue con CubeMX. 
+# PERO, para la facultad, suele ser mejor SUBIRLOS para que el profe 
+# pueda compilar sin configurar nada. 
+# Si decides NO subirlos, descomenta las siguientes líneas:
+# Drivers/STM32H5xx_HAL_Driver/
+# Drivers/CMSIS/

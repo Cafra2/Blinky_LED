@@ -1,0 +1,7 @@
+# Forzar que todos los archivos de texto tengan LF (estilo Unix) al ir al repo
+* text=auto eol=lf
+
+# Mantener archivos binarios sin tocar
+*.exe binary
+*.bin binary
+*.out binary
